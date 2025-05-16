@@ -311,3 +311,4 @@ def create_interface():
 # Create and launch the app
 if __name__ == "__main__":
     app = create_interface()
+    app.launch()
